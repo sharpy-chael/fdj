@@ -1,0 +1,123 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-image: url('images/img8.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+header {
+    background: linear-gradient(to bottom, #090080, #141ea8, #215ac3);
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(255, 255, 255);
+}
+
+.logo img {
+    height: 60px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+.h h1 {
+    font-size: 24px;
+    text-align: center;
+}
+.login-container{
+    background-color: rgba(105, 102, 102, 0.26);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(53, 53, 53, 0.2);
+    width: 90%;
+    max-width: 400px;
+    margin: 120px auto;
+}
+.signup-container {
+    background-color: rgba(105, 102, 102, 0.26);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(53, 53, 53, 0.2);
+    width: 90%;
+    max-width: 400px;
+    margin: 40px auto;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #122aff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #2d79ca;
+}
+
+.signup-option,
+.login-option {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.signup-option a,
+.login-option a {
+    color: #122aff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.signup-option a:hover,
+.login-option a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #122aff;
+    color: white;
+    margin-top: auto;
+}
